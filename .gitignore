@@ -1,0 +1,19 @@
+# Secrets
+.env
+firebase_key.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+
+# Zip files
+*.zip
+
+# VS Code
+.vscode/frontend/android/app/google-services.json
+backend/models/*.pth
+frontend/android/.kotlin/
