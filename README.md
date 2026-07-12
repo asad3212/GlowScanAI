@@ -1,76 +1,71 @@
-# GlowScanAI
+GlowScanAI 🌟
 
-GlowScanAI is an AI-powered mobile skincare application developed as a Final Year Project.
+AI-powered mobile skincare application built as a Final Year Project. GlowScanAI analyzes skin conditions using computer vision and provides personalized skincare recommendations for Pakistani users.
 
-## Features
+🎯 Overview
 
-- AI-based skin issue detection
-- Personalized skincare recommendations
-- Scan history
-- User authentication with Firebase
-- AI chatbot assistance
-- Flutter mobile application
-- Flask backend API
+GlowScanAI helps users identify and understand skin issues through AI-powered image analysis, then delivers tailored skincare routines and product recommendations — all wrapped in a clean, mobile-first experience.
 
-## Tech Stack
+✨ Features
 
-### Frontend
-- Flutter
-- Dart
 
-### Backend
-- Python
-- Flask
+🔍 AI-based skin issue detection using deep learning
+💡 Personalized skincare recommendations
+📊 Scan history tracking
+🔐 Secure user authentication (Firebase)
+💬 AI chatbot for skincare guidance (powered by Gemini API)
+📱 Cross-platform Flutter mobile app
 
-### AI & ML
-- PyTorch
-- EfficientNet
-- Hugging Face
 
-### Database
-- Firebase Authentication
-- Cloud Firestore
+🛠️ Tech Stack
 
-## Project Structure
+LayerTechnologyFrontendFlutter, DartBackendPython, FlaskAI/MLPyTorch, EfficientNet, Hugging Face, SigLIPAI AssistantGoogle Gemini APIDatabaseFirebase Authentication, Cloud Firestore
 
-```
+📁 Project Structure
+
 GlowScanAI/
 │
-├── frontend/
-│   └── Flutter Application
+├── frontend/          # Flutter mobile application
+│   └── lib/
+│       ├── screens/    # UI screens (auth, dashboard, scan, chat, etc.)
+│       ├── services/   # API, auth, firestore integration
+│       └── widgets/    # Reusable UI components
 │
-├── backend/
-│   └── Flask API + AI Model
+├── backend/           # Flask API + AI model
+│   ├── models/         # Skin analysis model logic
+│   ├── routes/         # API endpoints
+│   ├── services/       # Gemini chatbot integration
+│   └── recommendation/ # Recommendation engine
 │
 └── README.md
-```
 
-## Installation
+🚀 Getting Started
 
-### Backend
+Backend
 
-```bash
-cd backend
+bashcd backend
 pip install -r requirements.txt
 python app.py
-```
 
-### Frontend
+Frontend
 
-```bash
-cd frontend
+bashcd frontend
 flutter pub get
 flutter run
-```
 
-## Note
 
-The Firebase credentials and environment variables are intentionally excluded from this repository for security reasons.
+Note: Firebase credentials, environment variables, and the trained model file are excluded from this repository for security and size reasons. Contact for setup details if you'd like to run this locally.
 
-## Authors
 
-**Laraib Hamid**
-Software Engineer
 
-**M.Asad Arshad**
-Software Engineer
+👥 Authors
+
+This project was built as a Final Year Project by a team of three:
+
+
+Muhammad Asad Arshad — GitHub
+Laraib Hamid 
+Samavia Tanveer
+
+
+Supervised by Sir Adeel Shehzad, University of Gujrat.
